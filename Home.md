@@ -4,6 +4,10 @@ Sen-10-ces is a web application in development. It is my semestral project for t
 
 ***
 
+Sen-10-ces allows you to practice your language skills in a fast & simple fashion suited for today's fast & simple world. Try to translate real-world sentences from the language of your choice and see how you compare to Google's binary brain! Translate all ten sentences and earn that sweet, sweet dopamine!
+
+***
+
 The web app's user flow is simple:
 1. The user chooses the language they want to practice out of a given selection.
 2. The web app generates a list of ten sentences in the chosen language. The generating process is managed by a web scraping API and processing of the scraped data.
