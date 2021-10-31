@@ -28,3 +28,4 @@ The application uses several publicly available APIs:
 
 Here is the progress on the development of the web app:
 * 11.10. Wiki page has been created.
+* 31.10. Prepared the environment for the project. Wrote a very basic flask skeleton including some templates, just to get a feeling of working with Flask. So far no API used in code. First commit to GitHub.
