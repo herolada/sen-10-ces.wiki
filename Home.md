@@ -30,6 +30,6 @@ Here is the progress on the development of the web app:
 * 11.10. Wiki page has been created.
 * 31.10. Prepared the environment for the project. Wrote a very basic flask skeleton including some templates, just to get a feeling of working with Flask. So far no API used in code. First commit to GitHub.
 * xx.11. Backend in the form of Flask API.
-* yy.11. Translation API with Google Translate
+* yy.11. Translation API with Google Translate and Twinword API for text similarity both incorporated into the backend.
 * 20.12. - 23.12. Frontend with React. Makes calls to the Flask backend API and presents the results.
 * 25.12. - 28.12. CSS to make it real stylish. App is finished and ready to ship!
